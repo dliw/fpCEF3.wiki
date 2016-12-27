@@ -75,13 +75,13 @@ For a multiprocess application additionally a subprocess application is needed. 
 
 5. copy the `Chromium Embedded Framework` framework into the directory `Contents/Frameworks`
 
-6. copy the `subprocess.app` into this directory
+6. copy the `subprocess.app` into the same directory
 
 7. compile and run the application
 
 
 # General notes
-* make sure to setup the target OS to `Darwin` and the target CPU to `x86_64`
+* make sure to set the target OS to `Darwin` and the target CPU to `x86_64`
 * Lazarus can be used to create the application bundle, however **don't forget** to replace the symbolic link inside the bundle with the actual binary [as described here](#cocoa-bundles-vs-lazarus-bundles)
   
   For the subprocess bundle one additional steps are needed:
