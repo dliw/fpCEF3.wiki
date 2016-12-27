@@ -16,7 +16,8 @@ Therefore the `LCLSimple` and `SubProcess` examples use an **Execute after** com
 
 
 # LCLSimple example
-## Instructions for a single process
+## Instructions for the single-process mode
+*Please note: The single-process mode in CEF is very much unmaintained and not tested very well. It is strongly recommended to use the default multi-process mode instead.*
 
 1. open the `LCLSimple` project, available in the `Examples` directory of fpCEF3
 
@@ -41,7 +42,7 @@ Therefore the `LCLSimple` and `SubProcess` examples use an **Execute after** com
 
 6. compile and run the application
 
-## Instructions for multi-process
+## Instructions for the multi-process mode
 For a multiprocess application additionally a subprocess application is needed. For `LCLSimple` the unmodified default CEF subprocess application in `Examples/SubProcess` can be used.
 
 ### Subprocess
@@ -93,3 +94,5 @@ For a multiprocess application additionally a subprocess application is needed. 
   If the subprocess does **not** follow this naming rule, `CefBrowserSubProcess` must be set to the path of the subprocess executable (like in the description above).
 
   However it is recommended to follow the naming convention (unlike the description above). In this case `CefBrowserSubProcess` is not needed.
+
+  Don't forget to change the `CFBundleExecutable` key in the `Info.plist` file if you rename the executable.
